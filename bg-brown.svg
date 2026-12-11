@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="683" viewBox="0 0 1440 683">
+  <defs>
+    <linearGradient id="bg-brown-a" x1="59.842%" x2="55.86%" y1="100%" y2="4.525%">
+      <stop offset="0%" stop-color="#653429"/>
+      <stop offset="100%" stop-color="#CA633E"/>
+    </linearGradient>
+    <linearGradient id="bg-brown-c" x1="35.696%" x2="56.527%" y1="106.106%" y2="1.165%">
+      <stop offset="0%" stop-color="#385517"/>
+      <stop offset="100%" stop-color="#8CC63F"/>
+    </linearGradient>
+    <rect id="bg-brown-b" width="1460.856" height="593.473" x=".445" y=".875"/>
+    <filter id="bg-brown-d" width="103.5%" height="101.7%" x="-1.8%" y="-.8%" filterUnits="objectBoundingBox">
+      <feOffset dy="2" in="SourceAlpha" result="shadowOffsetOuter1"/>
+      <feGaussianBlur in="shadowOffsetOuter1" result="shadowBlurOuter1" stdDeviation="2"/>
+      <feColorMatrix in="shadowBlurOuter1" result="shadowMatrixOuter1" values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.5 0"/>
+      <feMerge>
+        <feMergeNode in="shadowMatrixOuter1"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <rect id="bg-brown-e" width="675.902" height="1440" x=".5" y=".5"/>
+  </defs>
+  <g fill="none" fill-rule="evenodd" transform="translate(-1 -6)">
+    <g transform="translate(.55 .555)">
+      <rect width="1460.856" height="595.602" x="1.014" y=".891" fill="url(#bg-brown-a)"/>
+      <g opacity=".506" transform="translate(.507 2.007)">
+        <rect width="1459.856" height="592.473" x=".945" y="1.375" stroke="url(#bg-brown-c)"/>
+      </g>
+    </g>
+    <g filter="url(#bg-brown-d)" transform="rotate(-90 342 341)">
+      <mask id="bg-brown-f" fill="#fff">
+        <use xlink:href="#bg-brown-e"/>
+      </mask>
+      <polygon fill="#FFF" points="369.276 -54.648 565.816 -74.309 441.293 1681.057 244.754 1700.719" mask="url(#bg-brown-f)" opacity=".103" transform="rotate(-13 405.285 813.205)"/>
+      <polygon fill="#FFF" points="788.523 -63.981 1069.001 -92.04 944.478 1663.327 664 1691.386" mask="url(#bg-brown-f)" opacity=".158" transform="rotate(-13 866.5 799.673)"/>
+      <polygon fill="#FFF" points="-97.719 -63.981 182.759 -92.04 58.237 1663.327 -222.241 1691.386" mask="url(#bg-brown-f)" opacity=".055" transform="rotate(-13 -19.741 799.673)"/>
+      <polygon fill="#FFF" points="445.404 -76.912 640.67 -60.11 747.08 1703.321 551.814 1686.52" mask="url(#bg-brown-f)" opacity=".043" transform="rotate(11 596.242 813.205)"/>
+      <polygon fill="#FFF" points="-300.627 -94.366 -8.745 -69.251 97.665 1694.18 -194.217 1669.065" mask="url(#bg-brown-f)" opacity=".103" transform="rotate(11 -101.481 799.907)"/>
+      <polygon fill="#FFF" points="148.971 -83.07 279.148 -71.869 385.558 1691.562 255.381 1680.361" mask="url(#bg-brown-f)" opacity=".155" transform="rotate(11 267.265 804.246)"/>
+    </g>
+  </g>
+</svg>
