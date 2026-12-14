@@ -265,7 +265,7 @@
       <div class="scroll-wrapper page" data-scroll>
 <div class="components-wrapper"><div class="mb-3 mb-md-5 hero-slider position-relative" data-mouse-area>
     <div class="wrapper h-100">
-      <div class="parallax-wrapper slider-wrapper image-wrapper wide position-relative mb-2 cursor-grab h-100 wrapped" data-parallax="{&quot;speed&quot;:0.6,&quot;wrapped&quot;:true,&quot;offset&quot;:0.1,&quot;global&quot;:false}"><div class="parallax"><div class="position-relative h-100 w-100 position-absolute t-0 l-0"><div class="swiper-container position-relative h-100 w-100" data-swiper="{&quot;loop&quot;:true,&quot;effect&quot;:&quot;fade&quot;,&quot;autoplay&quot;:true,&quot;navigation&quot;:{&quot;nextEl&quot;:&quot;.swiper-next-hero-slider-hero&quot;,&quot;prevEl&quot;:&quot;.swiper-prev-hero-slider-hero&quot;}}"><div class="swiper-wrapper"><div class="swiper-slide"><div class="image h-100 w-100 bg-center cover" style="background-image: url('/media/1FhS4n-5.jpg')"></div></div><div class="swiper-slide"><div class="image h-100 w-100 bg-center cover" style="background-image: url('/media/5BXfDs-6.jpg')"></div></div><div class="swiper-slide"><div class="image h-100 w-100 bg-center cover" style="background-image: url('/media/nLsSQt-7.jpg')"></div></div><div class="swiper-slide"><div class="image h-100 w-100 bg-center cover" style="background-image: url('/media/TlaZA6-8.jpg')"></div></div></div></div></div></div></div>
+      <div class="parallax-wrapper slider-wrapper image-wrapper wide position-relative mb-2 cursor-grab h-100 wrapped" data-parallax="{&quot;speed&quot;:0.6,&quot;wrapped&quot;:true,&quot;offset&quot;:0.1,&quot;global&quot;:false}"><div class="parallax"><div class="position-relative h-100 w-100 position-absolute t-0 l-0"><div class="swiper-container position-relative h-100 w-100" data-swiper="{&quot;loop&quot;:true,&quot;effect&quot;:&quot;fade&quot;,&quot;autoplay&quot;:true,&quot;navigation&quot;:{&quot;nextEl&quot;:&quot;.swiper-next-hero-slider-hero&quot;,&quot;prevEl&quot;:&quot;.swiper-prev-hero-slider-hero&quot;}}"><div class="swiper-wrapper"><div class="swiper-slide"><div class="image h-100 w-100 bg-center cover" style="background-image: url('/media/mall-2026-04.jpg')"></div></div><div class="swiper-slide"><div class="image h-100 w-100 bg-center cover" style="background-image: url('/media/mall-2026-01.jpg')"></div></div><div class="swiper-slide"><div class="image h-100 w-100 bg-center cover" style="background-image: url('/media/mall-2026-02.jpg')"></div></div><div class="swiper-slide"><div class="image h-100 w-100 bg-center cover" style="background-image: url('/media/mall-2026-05.jpg')"></div></div><div class="swiper-slide"><div class="image h-100 w-100 bg-center cover" style="background-image: url('/media/mall-2026-03.jpg')"></div></div></div></div></div></div></div>
       <div class="swiper-controls d-flex justify-content-between">
         <div class="swiper-prev swiper-prev-hero-slider-hero cursor-pointer hover-control control d-flex align-items-center justify-content-center">
 <svg class="arrow fill-path" aria-hidden="true" viewBox="0 0 30 15" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
@@ -495,6 +495,30 @@ prijateljska atmosfera, dobar komšiluk i istinski luksuz.</p>
 </div>
       </div>
     </div>
+  </div>
+<div class="mb-3 mb-md-5 mall-video container">
+    <style>
+      .mall-video__frame{position:relative;width:100%;padding-top:56.25%;overflow:hidden;background:#2b2524 url('/media/mall-2026-video-poster.jpg') center/cover no-repeat}
+      .mall-video__media{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;display:block}
+    </style>
+    <div class="mall-video__frame">
+      <video class="mall-video__media" data-mall-video muted loop playsinline preload="none" poster="/media/mall-2026-video-poster.jpg" aria-label="West 65 Mall, snimak iz vazduha">
+        <source src="/media/mall-2026-video.mp4" type="video/mp4">
+      </video>
+    </div>
+    <script>
+      (function () {
+        var v = document.querySelector('[data-mall-video]')
+        if (!v) return
+        v.muted = true
+        v.loop = true
+        var play = function () { var p = v.play(); if (p && p.catch) p.catch(function () {}) }
+        if (!('IntersectionObserver' in window)) { play(); return }
+        new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) { if (e.isIntersecting) play(); else v.pause() })
+        }, { rootMargin: '200px 0px' }).observe(v)
+      })()
+    </script>
   </div>
 <div class="mb-3 mb-md-5 waypoint news-slider pt-2 pt-md-4 position-relative" data-waypoint>
     <div class="parallax-wrapper w-100 wrapped position-absolute" data-parallax="{&quot;speed&quot;:0.4,&quot;wrapped&quot;:true,&quot;offset&quot;:0,&quot;global&quot;:false}"><div class="parallax"><div class="cover w-100 h-100" style="background-image: url('/media/4XCuPO-mall-bck.svg')"></div></div></div>
